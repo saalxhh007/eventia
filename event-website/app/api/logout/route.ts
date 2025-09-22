@@ -1,0 +1,12 @@
+import { NextResponse } from "next/server"
+
+export async function GET() {
+  const response = NextResponse.json({ message: "Logout successful" })
+  response.cookies.set("x-user-role", "", {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === "production",
+    maxAge: 0, // Expire immediately
+    path: "/",
+  })
+  return response
+}

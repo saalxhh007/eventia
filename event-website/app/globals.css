@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* #f6e8df */
+    --foreground: 334 36% 36%; /* #B95E82 */
+    --card: 42 100% 90%; /* #FFECC0 */
+    --card-foreground: 0 0% 36%; /* #B95E82 */
+    --popover: 0 0% 100%; /* #FFECC0 */
+    --popover-foreground: 334 36% 36%; /* #B95E82 */
+
+    --primary: 20 100% 80%; /* #FFC29B */
+    --primary-foreground: 334 36% 36%; /* #B95E82 */
+
+    --secondary: 0 72% 77%; /* #F39F9F */
+    --secondary-foreground: 334 36% 36%; /* #B95E82 */
+
+    --muted: 42 100% 88%; /* Slightly darker beige */
+    --muted-foreground: 334 36% 36%; /* #B95E82 */
+
+    --accent: 334 36% 36%; /* #B95E82 */
+    --accent-foreground: 42 100% 90%; /* #FFECC0 */
+
+    --destructive: 0 72% 55%; /* stronger red tone */
+    --destructive-foreground: 42 100% 90%; /* light beige */
+
+    --border: 42 50% 80%; /* beige border */
+    --input: 42 50% 75%; /* beige input background */
+    --ring: 334 36% 36%; /* #B95E82 */
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 42 100% 90%; /* #FFECC0 */
+    --sidebar-foreground: 334 36% 36%; /* #B95E82 */
+    --sidebar-primary: 20 100% 80%; /* #FFC29B */
+    --sidebar-primary-foreground: 334 36% 36%; /* #B95E82 */
+    --sidebar-accent: 0 72% 77%; /* #F39F9F */
+    --sidebar-accent-foreground: 334 36% 36%; /* #B95E82 */
+    --sidebar-border: 42 50% 80%;
+    --sidebar-ring: 334 36% 36%; /* #B95E82 */
+  }
+
+  .dark {
+    --background: 334 36% 12%; /* Darkened deep rose */
+    --foreground: 42 100% 90%; /* #FFECC0 */
+    --card: 334 36% 16%;
+    --card-foreground: 42 100% 90%;
+    --popover: 334 36% 16%;
+    --popover-foreground: 42 100% 90%;
+
+    --primary: 20 100% 70%; /* softer peach */
+    --primary-foreground: 334 36% 16%;
+
+    --secondary: 0 72% 65%; /* softened pink */
+    --secondary-foreground: 334 36% 16%;
+
+    --muted: 334 36% 20%;
+    --muted-foreground: 42 100% 80%;
+
+    --accent: 334 36% 36%; /* deep rose */
+    --accent-foreground: 42 100% 90%;
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 42 100% 90%;
+
+    --border: 334 36% 25%;
+    --input: 334 36% 25%;
+    --ring: 20 100% 70%;
+
+    --chart-1: 20 100% 70%; /* peach */
+    --chart-2: 0 72% 65%; /* pink */
+    --chart-3: 334 36% 36%; /* deep rose */
+    --chart-4: 42 100% 90%; /* beige */
+    --chart-5: 334 36% 25%; /* darker rose */
+
+    --sidebar-background: 334 36% 16%;
+    --sidebar-foreground: 42 100% 90%;
+    --sidebar-primary: 20 100% 70%;
+    --sidebar-primary-foreground: 334 36% 16%;
+    --sidebar-accent: 0 72% 65%;
+    --sidebar-accent-foreground: 334 36% 16%;
+    --sidebar-border: 334 36% 25%;
+    --sidebar-ring: 20 100% 70%;
+  }
+}
+
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
